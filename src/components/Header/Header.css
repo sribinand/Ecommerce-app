@@ -1,0 +1,21 @@
+.header {
+    background-color: cornflowerblue;
+    padding: 20px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.logout-btn {
+    background-color: red;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+
+}
